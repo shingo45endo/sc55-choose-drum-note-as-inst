@@ -1,0 +1,23 @@
+{
+  "name": "sc55-choose-drum-note-as-inst",
+  "version": "0.1.0",
+  "description": "A PoC of choosing a drum note as an instrument on SC-55",
+  "type": "module",
+  "scripts": {
+    "lint": "eslint {*.js,*.html}"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+ssh://git@github.com/shingo45endo/sc55-choose-drum-note-as-inst.git"
+  },
+  "author": "shingo45endo",
+  "license": "MIT",
+  "bugs": {
+    "url": "https://github.com/shingo45endo/sc55-choose-drum-note-as-inst/issues"
+  },
+  "homepage": "https://github.com/shingo45endo/sc55-choose-drum-note-as-inst#readme",
+  "devDependencies": {
+    "eslint": "^7.32.0",
+    "eslint-plugin-html": "^6.2.0"
+  }
+}
